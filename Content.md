@@ -1,1 +1,1 @@
-Illustrator, vectors
+Illustrator, vector, illustrations, northwest, Seattle, green, cartoons, games, coffee, sweets, control, clean, chaotic, modern, physical, build, cats, macabre, underground, adorable, sharp, leader, clear, comfortable, toys, small, big, detailed, simple, hidden, obvious, multitasking, efficient, historical, power, education, cute, rhythm, fast, perpendicular, puzzle, polished, Bauhaus, feminist, food, bright, dark, strong, happy, correct.
